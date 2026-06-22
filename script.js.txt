@@ -1,0 +1,21 @@
+document.getElementById("year").innerText = new Date().getFullYear();
+
+function enrollAlert() {
+    alert("Thanks! The admissions team will get in touch with you shortly.");
+}
+
+function courseDetail(course) {
+    let details = {
+        "CS": "Computer Science: 4-Year BS Program. Subjects include C++, Python, Web Development, Artificial Intelligence, Databases, and Object-Oriented Programming (OOP).",
+        "BBA": "Business Administration: Marketing, Finance, HR, Entrepreneurship. 4-Year Degree Program.",
+        "English": "English Speaking (3-Month Course): Grammar, Vocabulary, IELTS Prep & Speaking Practice.",
+        "Math": "Mathematics: Covers Calculus, Statistics & Discrete Mathematics. BS & MS Programs Available."
+    };
+    alert(details[course]);
+}
+
+function submitForm(e) {
+    e.preventDefault();
+    alert("Thank you! Our team will get back to you within 24 hours.");
+    document.getElementById("contactForm").reset();
+}

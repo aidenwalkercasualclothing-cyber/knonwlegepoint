@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KnowledgePoint Academy - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h2>KnowledgePoint Academy</h2></header>
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="">About</a>
+    <a href="">Courses</a>
+    <a href="">Contact</a>
+</nav>
+
+<section class="banner">
+    <h1>Building Futures, Starting Here</h1>
+    <p>Quality Education | Expert Teachers | 10,000+ Students</p>
+    <button class="btn" onclick="enrollAlert()">Enroll Now</button>
+</section>
+
+<div class="container" id="courses">
+    <h2 style="text-align:center; color:#1e3a8a; margin-bottom:20px;">Popular Courses</h2>
+    <div class="courses">
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Comprehensive Training in Programming, Artificial Intelligence & Web Development</p>
+            <button class="btn" onclick="courseDetail('CS')">Details</button>
+        </div>
+        <div class="card">
+            <h3>Business Admin</h3>
+            <p>Leadership, Management & Entrepreneurship Skills</p>
+            <button class="btn" onclick="courseDetail('BBA')">Details</button>
+        </div>
+        <div class="card">
+            <h3>English Speaking</h3>
+            <p>Become Fluent in English in Just 3 Months</p>
+            <button class="btn" onclick="courseDetail('English')">Details</button>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <h2 style="text-align:center; color:#1e3a8a; margin-bottom:20px;">All Courses</h2>
+    <div class="courses">
+        <div class="card">
+            <h3>BS Computer Science</h3>
+            <p><b>Duration:</b> 4 Years<br><b>Fee:</b> 80,000/semester<br>C++, Python, AI, Web Dev, Database</p>
+            <button class="btn" onclick="courseDetail('CS')">Apply Now</button>
+        </div>
+        <div class="card">
+            <h3>BBA Business Admin</h3>
+            <p><b>Duration:</b> 4 Years<br><b>Fee:</b> 70,000/semester<br>Marketing, Finance, HR, Management</p>
+            <button class="btn" onclick="courseDetail('BBA')">Apply Now</button>
+        </div>
+        <div class="card">
+            <h3>English Speaking</h3>
+            <p><b>Duration:</b> 3 Months<br><b>Fee:</b> 15,000<br>Grammar, IELTS, Speaking Practice</p>
+            <button class="btn" onclick="courseDetail('English')">Apply Now</button>
+        </div>
+        <div class="card">
+            <h3>BS Mathematics</h3>
+            <p><b>Duration:</b> 4 Years<br><b>Fee:</b> 60,000/semester<br>Calculus, Statistics, Discrete Math</p>
+            <button class="btn" onclick="courseDetail('Math')">Apply Now</button>
+        </div>
+    </div>
+</div>
+
+</div>
+<div class="container">
+    <div class="about-box">
+        <h2>About Us</h2>
+        <p>Since 2015, KnowledgePoint Academy has been committed to delivering high-quality education and practical skills training. Our mission is to make learning accessible, affordable, and career-focused for every student. With over 10,000 successful graduates and a 90% job placement rate, we continue to help students build brighter futures.</p>
+    </div>
+
+    <div class="about-box">
+        <h2>Our Team</h2>
+        <p>50+ qualified teachers | PhD holders | Industry experts | 24/7 student support</p>
+    </div>
+
+    <div class="about-box">
+        <h2>Mission & Vision</h2>
+        <p><b>Mission:</b> Empowering Students for a Future-Ready Career<br>
+        <b>Vision:</b> Pakistan’s #1 Online & On-Campus Learning Platform</p>
+    </div>
+</div>
+<div class="container" id="contact">
+    <h2 style="text-align:center; color:#1e3a8a; margin-bottom:20px;">Contact Us</h2>
+
+    <div class="contact-form">
+        <form id="contactForm" onsubmit="submitForm(event)">
+            <label>Name:</label>
+            <input type="text" required placeholder="Enter Your Name">
+
+            <label>Email:</label>
+            <input type="email" required placeholder="email@example.com">
+
+            <label>Message:</label>
+            <textarea rows="5" required placeholder="Enter Your Name..."></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+
+    <div class="about-box" style="margin-top:30px; text-align:center;">
+        <h3>Address:Karachi, Pakistan</h3>
+        <p>Karachi Pakistan<br>
+        Phone: 03303283952<br>
+        Email: muhamad.76404@edu.iqra.pk</p>
+    </div>
+<footer>
+    <p>© <span id="year"></span> KnowledgePoint Academy | Karachi, Pakistan</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
